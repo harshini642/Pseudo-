@@ -1,0 +1,8 @@
+
+p:hover {
+  color: blue;
+}
+
+p:first-child {
+  font: bold;
+}
